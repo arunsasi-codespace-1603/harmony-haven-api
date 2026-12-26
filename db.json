@@ -20,6 +20,12 @@
             },
             {
                 "id": 3,
+                "slug": "experts",
+                "label": "Experts",
+                "path": "/experts"
+            },
+             {
+                "id": 4,
                 "slug": "contact",
                 "label": "Contact",
                 "path": "/contact"
