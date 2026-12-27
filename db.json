@@ -24,7 +24,7 @@
                 "label": "Experts",
                 "path": "/experts"
             },
-             {
+            {
                 "id": 4,
                 "slug": "contact",
                 "label": "Contact",
@@ -454,7 +454,22 @@
                             "category": "Well-being"
                         }
                     ]
-                }
+                },
+                "teams": {
+                    "id": "teamst-overview",
+                    "eyebrow": "Our Professionals",
+                    "tagline": "Compassion, awareness, and support for every mind.",
+                    "heading": "Meet the people behind your care.",
+                    "description": [
+                        "Our experienced team is here to help you navigate life's challenges with understanding and compassion."
+                    ]
+                },
+                "featuredExpertIds": [
+                    "expert-1",
+                    "expert-2",
+                    "expert-3",
+                    "expert-4"
+                ]
             }
         },
         {
@@ -561,50 +576,28 @@
             }
         },
         {
-            "id": "contact",
-            "title": "contact",
+            "id": "our-team",
+            "title": "Our Team",
+            "slug": "our-team",
             "sections": {
                 "hero": {
-                    "id": "services-hero",
+                    "id": "our-team-hero",
                     "image": "/images/page-contact/hero-banner.png",
                     "imageAlt": "A peaceful and welcoming space for mental well-being",
-                    "tagLine": "How We Can Help",
-                    "title": "Support for every stage of your journey.",
-                    "description": "Find guidance, understanding, and support that meets your needs."
+                    "eyebrow": "Meet Our Team",
+                    "tagline": "Compassionate experts, here for you.",
+                    "description": "Meet our dedicated professionals, committed to supporting your mental health and well-being."
                 },
-                "contactInfo": {
-                    "id": "contact-information",
-                    "items": [
-                        {
-                            "id": "general-enquiries",
-                            "title": "Contact us",
-                            "label": "Email",
-                            "email": "info@harmonyhaven.org",
-                            "description": "Ask us about becoming a client, partner, or sponsors."
-                        },
-                        {
-                            "id": "donations",
-                            "title": "Donations",
-                            "label": "Email",
-                            "email": "donations@harmonyhaven.org",
-                            "description": "Get in touch with us to learn more about supporting our work."
-                        }
-                    ]
-                },
-                "socialMedia": {
-                    "title": "Follow us",
-                    "location": "Thrissur, Kerala",
-                    "items": [
-                        {
-                            "id": "facebook",
-                            "platform": "Facebook",
-                            "url": "https://www.facebook.com/"
-                        },
-                        {
-                            "id": "instagram",
-                            "platform": "Instagram",
-                            "url": "https://www.instagram.com/"
-                        }
+                "experts": {
+                    "id": "experts",
+                    "eyebrow": "Our Professionals",
+                    "heading": "Meet the people behind your care.",
+                    "description": "Our experienced team is here to help you navigate life's challenges with understanding and compassion.",
+                    "expertIds": [
+                        "expert-1",
+                        "expert-2",
+                        "expert-3",
+                        "expert-4"
                     ]
                 }
             }
@@ -871,6 +864,53 @@
             "description": "Have a question or need support? Send us a message. We'd love to hear from you and help you find the right path towards better wellbeing.",
             "image": "/images/contact/contact.jpeg",
             "imageAlt": "A welcoming space for contact and support"
+        }
+    ],
+    "experts": [
+        {
+            "id": "expert-1",
+            "name": "Arun",
+            "role": "Clinical Psychologist",
+            "image": "/images/experts/exp-1.jpg",
+            "imageAlt": "Portrait of a clinical psychologist",
+            "expertise": [
+                "Anxiety Support",
+                "Emotional Well-being"
+            ],
+            "email": "info@harmonyhaven.org",
+            "availability": "Available",
+            "description": "Providing compassionate guidance for emotional well-being.",
+            "featured": true
+        },
+        {
+            "id": "expert-2",
+            "name": "Expert Name",
+            "role": "Wellness Therapist",
+            "image": "/images/experts/exp-2.jpg",
+            "imageAlt": "Portrait of a wellness therapist",
+            "expertise": [
+                "Stress Management",
+                "Personal Growth"
+            ],
+            "email": "info@harmonyhaven.org",
+            "availability": "Available",
+            "description": "Helping people develop healthy coping strategies.",
+            "featured": true
+        },
+        {
+            "id": "expert-3",
+            "name": "Expert Name",
+            "role": "Family Counsellor",
+            "image": "/images/experts/exp-3.jpg",
+            "imageAlt": "Portrait of a family counsellor",
+            "expertise": [
+                "Family Relationships",
+                "Communication"
+            ],
+            "email": "info@harmonyhaven.org",
+            "availability": "Available",
+            "description": "Supporting families through life's challenges.",
+            "featured": true
         }
     ]
 }
